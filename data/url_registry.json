@@ -23491,6 +23491,10 @@
     "first_seen": "2026-09-13",
     "slug": "eagle-street-and-kruger-parade-traffic-signal-refurbishment"
    },
+   "INF03975|redbank plains road pedestrian crossing traffic signal refurbishment|Bellbird Park": {
+    "first_seen": "2026-12-02",
+    "slug": "redbank-plains-road-pedestrian-crossing-traffic-signal-refurbishment"
+   },
    "INF04031|ipswich civic centre forecourt upgrade|Ipswich": {
     "first_seen": "2026-09-13",
     "slug": "ipswich-civic-centre-forecourt-upgrade"
@@ -25035,6 +25039,14 @@
     "first_seen": "2026-08-21",
     "slug": "springfield-lakes-boulevard-pedestrian-refuge-island-springfield-lakes"
    },
+   "INF05569|old logan road and addison road traffic signal refurnishment works|Camira": {
+    "first_seen": "2026-12-02",
+    "slug": "old-logan-road-and-addison-road-traffic-signal-refurnishment-works"
+   },
+   "INF05570|bertha street and mill street traffic light upgrade works|Goodna": {
+    "first_seen": "2026-12-02",
+    "slug": "bertha-street-and-mill-street-traffic-light-upgrade-works"
+   },
    "INF05571|mount juillerat drive safety improvements|Redbank Plains": {
     "first_seen": "2026-08-21",
     "slug": "mount-juillerat-drive-safety-improvements-redbank-plains"
@@ -25154,6 +25166,22 @@
    "INF05649|trevor street drainage rehabilitation|Bellbird Park": {
     "first_seen": "2026-10-20",
     "slug": "trevor-street-drainage-rehabilitation"
+   },
+   "INF05652|hunter street workshops street traffic light upgrade works|Brassall": {
+    "first_seen": "2026-12-02",
+    "slug": "hunter-street-workshops-street-traffic-light-upgrade-works"
+   },
+   "INF05653|old toowoomba road and lobb street traffic light upgrade works|One Mile": {
+    "first_seen": "2026-12-02",
+    "slug": "old-toowoomba-road-and-lobb-street-traffic-light-upgrade-works"
+   },
+   "INF05654|robertson road grange road traffic light upgrade works|Raceview": {
+    "first_seen": "2026-12-02",
+    "slug": "robertson-road-grange-road-traffic-light-upgrade-works"
+   },
+   "INF05655|spring mountain boulevarde and grande avenue traffic light upgrade works|Spring Mountain": {
+    "first_seen": "2026-12-02",
+    "slug": "spring-mountain-boulevarde-and-grande-avenue-traffic-light-upgrade-works"
    },
    "INF05662|sandalwood drive and deebing creek road kerb ramps|Yamanto": {
     "first_seen": "2026-10-28",
