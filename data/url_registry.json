@@ -24107,6 +24107,10 @@
     "first_seen": "2026-08-21",
     "slug": "dunrab-road-gravel-road-upgrade-goolman"
    },
+   "INF04854|dunrad road gravel road upgrade|Goolman": {
+    "first_seen": "2026-12-18",
+    "slug": "dunrad-road-gravel-road-upgrade"
+   },
    "INF04855|jim donald parklands footpath|Silkstone": {
     "first_seen": "2026-08-21",
     "slug": "jim-donald-parklands-footpath-silkstone"
@@ -25246,6 +25250,14 @@
    "INF05674|olga street pedestrian refuge|Ipswich": {
     "first_seen": "2026-12-10",
     "slug": "olga-street-pedestrian-refuge"
+   },
+   "INF05676|sinnathamby boulevard guardrail|Springfield Central": {
+    "first_seen": "2026-12-18",
+    "slug": "sinnathamby-boulevard-guardrail"
+   },
+   "INF05681|gladstone road site security|Sadliers Crossing": {
+    "first_seen": "2026-12-18",
+    "slug": "gladstone-road-site-security"
    },
    "LCC00039|rosewood library improvements|Rosewood": {
     "first_seen": "2026-08-21",
